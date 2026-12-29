@@ -1,8 +1,5 @@
 # 🌑 Gölge Hakikatler (Shadow Truths)
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ![Gölge Hakikatler Banner](assets/banner.png)
 
 *"Gerçek, her zaman yüzeyde parlamaz; bazen onu bulmak için gölgelere inmek gerekir."*
